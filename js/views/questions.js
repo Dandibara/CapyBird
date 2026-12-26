@@ -56,7 +56,7 @@ export function renderQuestionsBrowser(ctx) {
       : `${matches.length} matching question${matches.length === 1 ? "" : "s"}`;
     resultsEl.innerHTML = matches.slice(0, 80).map((r) => `
       <section class="panel" style="padding:14px 18px">
-        <p class="eyebrow" style="margin-bottom:4px">${escapeHtml(r.category.emoji)} ${escapeHtml(r.category.name)} · Plain #${r.puzzleNumber}</p>
+        <p class="eyebrow" style="margin-bottom:4px">${escapeHtml(r.category.emoji)} ${escapeHtml(r.category.name)} · CapyBird #${r.puzzleNumber}</p>
         <div style="font-weight:600;margin-bottom:6px">${escapeHtml(r.prompt)}</div>
         <details>
           <summary style="cursor:pointer;color:var(--muted);font-size:0.86rem">Show answer</summary>

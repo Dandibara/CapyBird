@@ -41,7 +41,7 @@ export function renderCompetitive(ctx) {
         <h2 style="font-size:1.35rem">${state.username ? `Ready to fly, ${escapeHtml(state.username)}` : "Local 1v1 Duel"}</h2>
         <p style="margin:0 0 18px">Your rating: <strong style="color:${div.color}">${div.name} ${state.rating.toLocaleString()}</strong> · ${state.compWins}W / ${state.compGames - state.compWins}L</p>
         <button class="btn-primary compact" id="btn-start-comp">Find Opponent (Bot Duel · 7 × 15s)</button>
-        <p style="font-size:0.78rem;margin:12px 0 0;opacity:0.75">On jetish.com, live 1v1 requires a free account. Here you can play instantly against a simulated pilot.</p>
+        <p style="font-size:0.78rem;margin:12px 0 0;opacity:0.75">Play instantly against a simulated pilot. Source code: <a href="https://github.com/Kazuma-Codes/CapyBird" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;text-underline-offset:3px">Kazuma-Codes/CapyBird</a>.</p>
       </section>
 
       <section class="panel">

@@ -1,4 +1,4 @@
-// Procedural Web Audio API synthesizer modeled directly on jetish.com's sound engine (1vg70rwwm3qew.js)
+// Procedural Web Audio API synthesizer for CapyBird
 // Master Gain -> DynamicsCompressor (-16dB, knee 12, ratio 3.5) -> destination
 // Stereo ping-pong Delay ambience bus (HPF 320Hz -> cross-fed L/R delays with LPF 3200Hz, fb 0.5)
 
@@ -12,7 +12,7 @@ const MIDI_NOTES = {
 const DELAY_TIMES = [0.23, 0.31];
 const freq = (note) => 440 * 2 ** ((MIDI_NOTES[note] - 69) / 12);
 
-class JetishAudio {
+class CapyBirdAudio {
   constructor() {
     this.ctx = null;
     this.master = null;
@@ -323,4 +323,4 @@ class JetishAudio {
   }
 }
 
-export const audio = new JetishAudio();
+export const audio = new CapyBirdAudio();

@@ -1,4 +1,4 @@
-// Multilingual natural-language number parser (matches Jetish's "2.5k", "1.2 million", "3b", "3 trillion", "$", commas, etc.)
+// Multilingual natural-language number parser for CapyBird ("2.5k", "1.2 million", "3b", "3 trillion", "$", commas, etc.)
 
 const SUFFIX_RULES = [
   [/^(k|thousand|thousands|mil|tsd|tausend|mille)$/, 1e3],
@@ -71,7 +71,7 @@ export function parseEstimateInput(raw, { unit = "count", scale = null, unitNoun
     } else if (mult < SCALE_MULT[scale]) {
       effectiveValue = val * mult;
     }
-    // Wait: on live Jetish, scale="billion" shows "Answer in billions" or lets user type "3,000" OR "3 trillion"
+    // Scale="billion" lets user type "3,000" OR "3 trillion"
     return {
       value: effectiveValue,
       displayValue: effectiveValue,

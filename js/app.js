@@ -1,4 +1,4 @@
-// Jetish — modular SPA shell (routing, header/footer, accessible overlays, keyboard handling)
+// CapyBird — modular SPA shell (routing, header/footer, accessible overlays, keyboard handling)
 
 import { audio } from "./audio.js";
 import { FlightBackdrop } from "./backdrop.js";
@@ -131,9 +131,11 @@ function renderHeader(route, { showModeNav = false, showLang = false } = {}) {
     <header class="app-header">
       <div class="header-left">
         <button class="icon-btn" id="btn-menu" aria-label="Open menu">${ICON.menu}</button>
-        <a href="#/" class="brand-link" aria-label="Jetish home">
-          <img class="brand-logo-dark" src="./assets/jetish-logo-dark.png" alt="Jetish" />
-          <img class="brand-logo-light" src="./assets/jetish-logo-light.png" alt="Jetish" />
+        <a href="#/" class="brand-link" aria-label="CapyBird home">
+          <span class="brand-wordmark">
+            <span class="brand-badge" aria-hidden="true">🐦</span>
+            <span>CapyBird</span>
+          </span>
           ${LOGO_HAT_SVG}
         </a>
       </div>
@@ -186,7 +188,7 @@ function renderFooter(route) {
   }
   footerHost.style.display = "flex";
   footerHost.innerHTML = `
-    <nav class="footer-nav" aria-label="About Jetish">
+    <nav class="footer-nav" aria-label="About CapyBird">
       <a href="#/how-to-play">How to play</a>
       <a href="#/about">About</a>
       <a href="#/faq">FAQ</a>
@@ -201,8 +203,8 @@ function renderFooter(route) {
       <a href="#/terms">Terms</a>
       <a href="#/sources">Sources</a>
     </nav>
-    <p style="margin:0">Join the community &nbsp; <a href="https://www.reddit.com/r/PlayPlain/" target="_blank" rel="noopener">r/PlayPlain</a> &nbsp; <a href="https://www.instagram.com/jetish_game/" target="_blank" rel="noopener">@jetish_game</a></p>
-    <p class="footer-note" style="margin:0">Jetish is only at jetish.com. Other sites using the name aren’t ours. · Local REA reconstruction sandbox.</p>
+    <p style="margin:0">Open source on GitHub &nbsp; <a href="https://github.com/Kazuma-Codes/CapyBird" target="_blank" rel="noopener noreferrer">Kazuma-Codes/CapyBird</a></p>
+    <p class="footer-note" style="margin:0">CapyBird — daily guessing game · github.com/Kazuma-Codes/CapyBird</p>
   `;
 }
 
@@ -232,14 +234,14 @@ function renderOverlay() {
       ["/questions", "📚", "Questions"],
       ["/how-to-play", "📖", "How to play"],
       ["/profile", "👤", "My account"],
-      ["/about", "ℹ️", "About Jetish"],
+      ["/about", "ℹ️", "About CapyBird"],
       ["/faq", "❓", "FAQ"],
     ];
     overlayHost.innerHTML = `
       <div class="drawer-scrim" id="drawer-scrim"></div>
       <aside class="drawer-panel" role="dialog" aria-modal="true" aria-label="Navigation menu">
         <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px">
-          <strong style="font-size:1.15rem">Jetish</strong>
+          <strong style="font-size:1.15rem">CapyBird</strong>
           <button class="icon-btn" id="drawer-close" aria-label="Close menu">${ICON.close}</button>
         </div>
         ${links.map(([href, ico, lbl]) => `<a href="#${href}" class="drawer-link ${r === href ? "active" : ""}"><span>${ico}</span><span>${lbl}</span></a>`).join("")}

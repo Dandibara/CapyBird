@@ -1,23 +1,23 @@
-// Full Jetish Hangar catalog (exact names extracted from 0a_grj-zylk4l.js) + procedural SVG silhouettes for every aircraft family
+// CapyBird Hangar catalog + procedural SVG silhouettes for CapyBird and aircraft families
 import { renderCapyBird } from "./svgs.js";
 
 export const PLANE_CATALOG = [
   {
     "id": "plain",
-    "name": "Classic",
-    "fullName": "Plain Jet",
+    "name": "CapyBird",
+    "fullName": "CapyBird",
     "rarity": "classic",
     "source": "default",
     "price": 0,
     "shape": "classic",
-    "body": "#f3f5f9",
-    "accent": "var(--accent)",
-    "stripe": "#94a3b8",
-    "desc": "The Plain jet. Always yours."
+    "body": "#2dd4bf",
+    "accent": "#a3e635",
+    "stripe": "#facc15",
+    "desc": "Your chill capybara on a tropical bird. Always yours."
   },
   {
     "id": "team-qish",
-    "name": "Team Qish",
+    "name": "Jungle Emerald",
     "rarity": "team",
     "source": "team",
     "price": 0,
@@ -25,11 +25,11 @@ export const PLANE_CATALOG = [
     "body": "#1e293b",
     "accent": "#d2fa4b",
     "stripe": "#d2fa4b",
-    "desc": "Rebrand campaign team livery."
+    "desc": "CapyBird community team livery."
   },
   {
     "id": "team-jetish",
-    "name": "Team Jetish",
+    "name": "Sky Capy",
     "rarity": "team",
     "source": "team",
     "price": 0,
@@ -37,7 +37,7 @@ export const PLANE_CATALOG = [
     "body": "#1e293b",
     "accent": "#6cb8ff",
     "stripe": "#6cb8ff",
-    "desc": "Rebrand campaign team livery."
+    "desc": "CapyBird community team livery."
   },
   {
     "id": "solid-gold",

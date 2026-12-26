@@ -1,4 +1,4 @@
-// Complete Jetish data bank: exact Plain #70 + all 69 archived puzzles from jetish.com, Competitive leaderboard, 24 badges, 20 languages, and info pages
+// CapyBird data bank: daily puzzle #70 + 69 archived puzzles, Competitive leaderboard, 24 badges, 7 languages, and info pages
 import { ARCHIVE_PUZZLES, BANK_COMP_QUESTIONS } from "./bank.js";
 
 const ALL_LANGUAGES = [
@@ -47,7 +47,7 @@ export const I18N = {
     yourPlanes: "Your planes",
     todaysShop: "Today's shop",
     archiveTitle: "Past puzzles",
-    archiveSub: "Every finished day of Jetish: its seven targets, the best answers in our lists and their real values. A day appears here once it's over, never while it can still be played.",
+    archiveSub: "Every finished day of CapyBird: its seven targets, the best answers in our lists and their real values. A day appears here once it's over, never while it can still be played.",
     howToPlay: "How to play",
     myAccount: "My account",
   },
@@ -73,7 +73,7 @@ export const I18N = {
     yourPlanes: "Tus aviones",
     todaysShop: "Tienda de hoy",
     archiveTitle: "Retos pasados",
-    archiveSub: "Cada día terminado de Jetish con sus siete objetivos y valores reales.",
+    archiveSub: "Cada día terminado de CapyBird con sus siete objetivos y valores reales.",
     howToPlay: "Cómo jugar",
     myAccount: "Mi cuenta",
   },
@@ -99,7 +99,7 @@ export const I18N = {
     yourPlanes: "Deine Flugzeuge",
     todaysShop: "Heutiger Shop",
     archiveTitle: "Vergangene Rätsel",
-    archiveSub: "Jeder abgeschlossene Tag von Jetish mit allen sieben Zielen.",
+    archiveSub: "Jeder abgeschlossene Tag von CapyBird mit allen sieben Zielen.",
     howToPlay: "Spielregeln",
     myAccount: "Mein Konto",
   },
@@ -125,7 +125,7 @@ export const I18N = {
     yourPlanes: "Tes avions",
     todaysShop: "Boutique du jour",
     archiveTitle: "Puzzles passés",
-    archiveSub: "Chaque journée terminée de Jetish et ses sept réponses.",
+    archiveSub: "Chaque journée terminée de CapyBird et ses sept réponses.",
     howToPlay: "Comment jouer",
     myAccount: "Mon compte",
   },
@@ -151,7 +151,7 @@ export const I18N = {
     yourPlanes: "आपके विमान",
     todaysShop: "आज की दुकान",
     archiveTitle: "पिछली पहेलियाँ",
-    archiveSub: "Jetish के हर पिछले दिन के सात लक्ष्य और वास्तविक उत्तर।",
+    archiveSub: "CapyBird के हर पिछले दिन के सात लक्ष्य और वास्तविक उत्तर।",
     howToPlay: "कैसे खेलें",
     myAccount: "मेरा खाता",
   },
@@ -203,7 +203,7 @@ export const I18N = {
     yourPlanes: "طائراتك",
     todaysShop: "متجر اليوم",
     archiveTitle: "الألغاز السابقة",
-    archiveSub: "كل أيام Jetish السابقة مع الإجابات الصحيحة.",
+    archiveSub: "كل أيام CapyBird السابقة مع الإجابات الصحيحة.",
     howToPlay: "طريقة اللعب",
     myAccount: "حسابي",
   },
@@ -364,12 +364,12 @@ export const LEADERBOARD_TOP_10 = [
 
 // Exact 24 badges inventory matching /api/me and /profile
 export const BADGES = [
-  { id: "joined", name: "Joined Jetish", emoji: "🛫", description: "Joined Jetish. Welcome aboard.", alwaysEarned: true },
-  { id: "recruiter", name: "Recruiter", emoji: "🎖️", description: "Invite 3 friends to fly Jetish.", sub: "Bronze: 3 to go" },
+  { id: "joined", name: "Joined CapyBird", emoji: "🛫", description: "Joined CapyBird. Welcome aboard.", alwaysEarned: true },
+  { id: "recruiter", name: "Recruiter", emoji: "🎖️", description: "Invite 3 friends to fly CapyBird.", sub: "Bronze: 3 to go" },
   { id: "streak-3", name: "On a Roll", emoji: "🔥", description: "Reach a 3-day streak.", sub: "3 days to go" },
   { id: "complete", name: "Complete", emoji: "✅", description: "Fill in your whole account: 100%." },
   { id: "above-clouds", name: "Above the Clouds", emoji: "☁️", description: "Finish a game at 2,500 m or higher.", sub: "Daily record" },
-  { id: "founding-voter", name: "Founding Voter", emoji: "⭐", description: "Voted in the Jetish vs Qish rebrand." },
+  { id: "founding-voter", name: "Early Flyer", emoji: "⭐", description: "Joined CapyBird in its early days." },
   { id: "first-dial", name: "First Dial", emoji: "✈️", description: "Finish your first daily game." },
   { id: "dialed", name: "Dialed In", emoji: "🎯", description: "Land a Dialed answer (within 1%)." },
   { id: "golden-touch", name: "Golden Touch", emoji: "✨", description: "Land a Dialed on the Golden Round." },
@@ -393,9 +393,9 @@ export const BADGES = [
 export const INFO_PAGES = {
   about: {
     eyebrow: "About",
-    title: "About Jetish",
+    title: "About CapyBird",
     blocks: [
-      { h: "Formerly Plain (playplain.app)", p: "Jetish started as Plain, a three-minute daily guessing game where you estimate real-world numbers and climb an aircraft toward 10,000 m cruising altitude. In December 2026, players voted in a community rebrand campaign — <strong>Jetish won with 56.4% vs. Qish at 43.6%</strong> — and the game moved home to <strong>jetish.com</strong>." },
+      { h: "A chill capybara, a flying bird, 7 daily numbers", p: "CapyBird is a three-minute daily guessing game where you estimate real-world numbers and climb a capybara riding a tropical bird through a lively jungle sky toward 10,000 m. Source code lives on GitHub at <a href=\"https://github.com/Kazuma-Codes/CapyBird\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Kazuma-Codes/CapyBird</strong></a>." },
       { h: "Fair, fast, ratio-scaled", p: "Every round uses logarithmic distance scoring so doubling and halving carry the exact same penalty. No trick questions, no pay-to-win shop items: Aircoins are earned strictly by playing." },
     ],
   },
@@ -403,31 +403,31 @@ export const INFO_PAGES = {
     eyebrow: "FAQ",
     title: "Frequently asked questions",
     blocks: [
-      { h: "When does the daily puzzle reset?", p: "Every day at midnight <strong>America/New_York</strong> time. Everyone worldwide plays the same 7 prompts." },
+      { h: "When does the daily puzzle reset?", p: "Every day at midnight <strong>America/New_York</strong> time. Everyone plays the same 7 prompts." },
       { h: "Can I buy Aircoins or streak freezes?", p: "No. Both Aircoins and streak freezes are earned solely through playing — never sold for money." },
-      { h: "How does the 38-day Hangar shop work?", p: "Today’s shop displays 4 rotating planes (1 Featured + 3 standard). Every shop plane returns within 38 days, with zero loot boxes." },
-      { h: "What happened to playplain.app?", p: "playplain.app redirects automatically to jetish.com and transfers your session safely." },
+      { h: "How does the 38-day Hangar shop work?", p: "Today’s shop displays 4 rotating skins (1 Featured + 3 standard). Every shop skin returns within 38 days, with zero loot boxes." },
+      { h: "Where is the source code?", p: "CapyBird is hosted on GitHub at <a href=\"https://github.com/Kazuma-Codes/CapyBird\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>github.com/Kazuma-Codes/CapyBird</strong></a>." },
     ],
   },
   questions: {
     eyebrow: "Community",
     title: "Suggest a question",
     blocks: [
-      { h: "Help build future flights", p: "Many daily Jetish prompts carry a player credit (like <em>Lucy D</em>, <em>Tiffany</em>, and <em>Freg</em> in Plain #70!). Every accepted fact needs a verifiable primary source and a single unambiguous real value." },
+      { h: "Help build future flights", p: "Open an issue or pull request on <a href=\"https://github.com/Kazuma-Codes/CapyBird\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Kazuma-Codes/CapyBird</strong></a> to suggest new prompts. Every accepted fact needs a verifiable primary source and a single unambiguous real value." },
     ],
   },
   creators: {
     eyebrow: "Creators",
     title: "For streamers & creators",
     blocks: [
-      { h: "Made for live play", p: "Jetish’s clean dark cockpit card, live altitude climb, and instant share summaries make it effortless to play on stream with your chat guessing along in real time." },
+      { h: "Made for live play", p: "CapyBird’s sunlit jungle sky, full-screen climb animation, live altitude tracker, and instant share summaries make it effortless to play on stream with your chat guessing along in real time." },
     ],
   },
   contact: {
     eyebrow: "Contact",
     title: "Get in touch",
     blocks: [
-      { h: "Community channels", p: "Join players on Reddit at <strong>r/PlayPlain</strong> or follow <strong>@jetish_game</strong> on Instagram. This local build runs completely offline in your browser." },
+      { h: "GitHub repository", p: "Find updates, report bugs, or contribute on GitHub at <a href=\"https://github.com/Kazuma-Codes/CapyBird\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>github.com/Kazuma-Codes/CapyBird</strong></a>." },
     ],
   },
   sources: {
@@ -439,23 +439,23 @@ export const INFO_PAGES = {
   },
   impressum: {
     eyebrow: "Legal",
-    title: "Impressum",
+    title: "Project info",
     blocks: [
-      { h: "Notice", p: "Jetish official site is at jetish.com. This workspace project is a local educational reconstruction built from REA reverse-engineering observations." },
+      { h: "Notice", p: "CapyBird source code is available at <a href=\"https://github.com/Kazuma-Codes/CapyBird\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>github.com/Kazuma-Codes/CapyBird</strong></a>." },
     ],
   },
   privacy: {
     eyebrow: "Legal",
     title: "Privacy",
     blocks: [
-      { h: "Local storage only", p: "In this local reconstruction, all game progress, streaks, Hangar purchases, settings, and profile details stay strictly inside your browser’s <code>localStorage</code>. No data is transmitted to any external server." },
+      { h: "Local storage only", p: "All CapyBird progress, streaks, Hangar purchases, settings, and profile details stay strictly inside your browser’s <code>localStorage</code>. No data is transmitted to any external server." },
     ],
   },
   terms: {
     eyebrow: "Legal",
     title: "Terms",
     blocks: [
-      { h: "Reconstruction notice", p: "Built locally for study and interactive demonstration of jetish.com’s mechanics, visual design system, scoring math, and procedural Web Audio engine." },
+      { h: "Usage notice", p: "CapyBird is an open-source browser guessing game hosted at <a href=\"https://github.com/Kazuma-Codes/CapyBird\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>github.com/Kazuma-Codes/CapyBird</strong></a>." },
     ],
   },
 };

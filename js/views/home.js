@@ -33,7 +33,7 @@ export function renderHome(ctx) {
   mainEl.innerHTML = `
     <section class="hero-card page-rise">
       <div class="hero-left">
-        <p class="eyebrow">PLAIN #${today.number} · ${today.shortDateLabel}</p>
+        <p class="eyebrow">CAPYBIRD #${today.number} · ${today.shortDateLabel}</p>
         <p class="seasonal-greeting hw">${tr(state.lang, "hwGreeting")}</p>
         <h1 class="hero-title">${tr(state.lang, "heroTitle")}${seasonalDotHtml(state.eventPref)}</h1>
         <p class="hero-desc">${tr(state.lang, "heroDesc")}</p>

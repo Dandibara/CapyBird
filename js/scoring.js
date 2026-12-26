@@ -1,4 +1,4 @@
-// Exact Jetish scoring, altitude, sinking, XP, badge, streak & flight physics engine
+// CapyBird scoring, altitude, sinking, XP, badge, streak & flight physics engine
 
 export const ROUND_TIME_MS = 30000;
 export const COMP_ROUND_TIME_MS = 15000;
@@ -279,7 +279,7 @@ function formatFactor(x) {
   return `${x.toFixed(1)}×`;
 }
 
-// Analytical damped spring extracted from Jetish bundle (k=160, c=18, m=1.2)
+// Analytical damped spring (k=160, c=18, m=1.2)
 export function dampedSpring(tMs, { stiffness = 160, damping = 18, mass = 1.2 } = {}) {
   if (tMs <= 0) return 0;
   const t = tMs / 1000;

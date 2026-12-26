@@ -135,7 +135,7 @@ export function renderProfile(ctx) {
     }
   };
   mainEl.querySelector("#btn-reset").onclick = () => {
-    if (confirm("Reset all local Jetish stats, streaks, and Hangar purchases?")) {
+    if (confirm("Reset all local CapyBird stats, streaks, and Hangar purchases?")) {
       resetState();
       toast("Local data reset");
       render();

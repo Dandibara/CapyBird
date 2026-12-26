@@ -13,7 +13,7 @@ export function renderHowToPlay(ctx) {
       <section class="panel">
         <p class="eyebrow">Rules</p>
         <h1 class="page-h1">How to play</h1>
-        <p style="margin:0">Every day at midnight New York time, Jetish sets 7 targets. Each one is a number: a height, a price, a population, a running time. Name the thing whose real value is closest, and your plane climbs.</p>
+        <p style="margin:0">Every day at midnight New York time, CapyBird sets 7 targets. Each one is a number: a height, a price, a population, a running time. Name the thing whose real value is closest, and your CapyBird climbs.</p>
       </section>
       <section class="panel">
         <h2>The rules</h2>
@@ -58,7 +58,7 @@ export function renderHowToPlay(ctx) {
         <p>Every point climbs <strong>10 m</strong>, up to the <strong>10,000 m</strong> ceiling. The first <strong>3 seconds</strong> are free; after that your plane sinks <strong>4 m/s</strong> (at most 108 m per round). Milestones: rooftops (500 m), clouds (2,500 m), Mount Everest (8,849 m), cruising altitude (9,500 m).</p>
       </section>
       <div style="text-align:center">
-        <a href="#/" class="btn-primary compact" style="display:inline-flex;width:auto;padding:0 28px">Play today’s Plain</a>
+        <a href="#/" class="btn-primary compact" style="display:inline-flex;width:auto;padding:0 28px">Play today’s flight</a>
       </div>
     </div>
   `;
@@ -76,7 +76,7 @@ export function renderInfoPage(ctx, key) {
         <h1 class="page-h1">${page.title}</h1>
       </section>
       ${page.blocks.map((b) => `<section class="panel"><h2>${b.h}</h2><p style="margin:0">${b.p}</p></section>`).join("")}
-      <div style="text-align:center"><a href="#/" class="btn-ghost">‹ Back to Jetish</a></div>
+      <div style="text-align:center"><a href="#/" class="btn-ghost">‹ Back to CapyBird</a></div>
     </div>
   `;
 }

@@ -1,4 +1,4 @@
-/* Jetish — exact reverse-engineered design system, themes, sky tokens, seasonal events & animations */
+/* CapyBird — design system, themes, sky tokens, seasonal events & animations */
 
 @font-face {
   font-family: "Geist";
@@ -104,7 +104,7 @@
   --sky-asphalt: color-mix(in oklab, var(--sky-horizon-runway) 20%, var(--bg));
   --sky-window: color-mix(in oklab, var(--golden-fill) 45%, #fff);
 
-  /* Exact Jetish aircraft shading tokens (dark mode) */
+  /* CapyBird shading tokens (dark mode) */
   --jet-hi: color-mix(in oklab, var(--fg) 92%, var(--zone-sharp));
   --jet-mid: color-mix(in oklab, var(--fg) 76%, var(--bg));
   --jet-lo: color-mix(in oklab, var(--fg) 42%, var(--bg));
@@ -189,7 +189,7 @@
   --sky-ground-deep: color-mix(in oklab, color-mix(in oklab, var(--zone-close) 30%, var(--sky-peak)) 82%, var(--sky-horizon-runway));
   --sky-asphalt: color-mix(in oklab, var(--sky-peak) 70%, var(--fg));
 
-  /* Exact Jetish aircraft shading tokens (light mode) */
+  /* CapyBird shading tokens (light mode) */
   --jet-hi: var(--surface);
   --jet-mid: color-mix(in oklab, var(--zone-sharp) 10%, var(--surface));
   --jet-lo: color-mix(in oklab, var(--fg) 22%, var(--surface));
@@ -2371,3 +2371,26 @@ button { cursor: pointer; background: none; border: none; }
 @media (prefers-reduced-motion: reduce) {
   .climb-speed-lines.active { animation: none !important; }
 }
+
+.brand-wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.18rem;
+  font-weight: 850;
+  letter-spacing: -0.03em;
+  color: var(--fg);
+  line-height: 1;
+}
+.brand-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #2dd4bf, #a3e635);
+  box-shadow: 0 4px 12px rgba(13, 148, 136, 0.28);
+  font-size: 1rem;
+}
+

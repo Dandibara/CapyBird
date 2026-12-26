@@ -118,7 +118,7 @@ export function createPlayController({ headerHost, mainEl, backdrop, currentRout
     mainEl.innerHTML = `
       <section class="play-card page-rise" aria-label="Flight summary">
         <div class="cat-row">
-          <span class="eyebrow accent" style="margin:0">${s.isCompetitive ? "COMPETITIVE 1V1 COMPLETE" : `PLAIN #${s.puzzle.number} COMPLETE`}</span>
+          <span class="eyebrow accent" style="margin:0">${s.isCompetitive ? "COMPETITIVE 1V1 COMPLETE" : `CAPYBIRD #${s.puzzle.number} COMPLETE`}</span>
           <span class="eyebrow" style="margin:0">${zone.label}</span>
         </div>
         <div class="summary-alt">${formatMeters(s.altitude)}</div>
@@ -155,7 +155,7 @@ export function createPlayController({ headerHost, mainEl, backdrop, currentRout
 
     mainEl.querySelector("#btn-share").onclick = async () => {
       const line = s.results.map((r) => emojis[r?.tier || "timeout"]).join("");
-      const text = `Jetish #${s.puzzle.number} ✈️ ${formatMeters(s.altitude)} (${zone.label})\n${line}\nhttps://jetish.com`;
+      const text = `CapyBird #${s.puzzle.number} 🐦 ${formatMeters(s.altitude)} (${zone.label})\n${line}\nhttps://github.com/Kazuma-Codes/CapyBird`;
       try {
         await navigator.clipboard.writeText(text);
         toast("Result copied to clipboard!");

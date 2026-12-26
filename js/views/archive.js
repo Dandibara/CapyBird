@@ -20,9 +20,9 @@ export function renderArchive(ctx, puzzleNum = null) {
       <div class="content-stack page-rise">
         <section class="panel">
           <p class="eyebrow">${escapeHtml(p.dateLabel)}</p>
-          <h1 class="page-h1">Plain #${p.number}</h1>
+          <h1 class="page-h1">CapyBird #${p.number}</h1>
           <p>The day’s seven targets and the closest answers in our lists, with their real values.</p>
-          <button class="btn-primary compact" id="btn-play-arch" style="margin-top:12px">Play this Plain</button>
+          <button class="btn-primary compact" id="btn-play-arch" style="margin-top:12px">Play this flight</button>
         </section>
         ${p.rounds.map((r, i) => `
           <section class="panel">
@@ -43,7 +43,7 @@ export function renderArchive(ctx, puzzleNum = null) {
         `).join("")}
         <div style="display:flex;justify-content:space-between">
           <a href="#/archive" class="btn-ghost">← All puzzles</a>
-          <a href="#/" class="btn-ghost">Play today’s Plain</a>
+          <a href="#/" class="btn-ghost">Play today’s flight</a>
         </div>
       </div>
     `;
@@ -73,7 +73,7 @@ export function renderArchive(ctx, puzzleNum = null) {
               <a href="#/archive/${p.number}" class="archive-info">
                 <div>
                   <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-                    <span class="title">Plain #${p.number}</span>
+                    <span class="title">CapyBird #${p.number}</span>
                     <span class="date">${escapeHtml(p.dateLabel)}</span>
                     ${st?.completed ? `<span class="badge-chip flying" style="position:static">✓ ${formatMeters(st.bestAltitude)}</span>` : ""}
                   </div>
