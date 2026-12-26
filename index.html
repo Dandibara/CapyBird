@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light" data-mode="daily">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#bfece2" />
+  <meta name="color-scheme" content="dark light" />
+  <title>Jetish — play Plain, the daily guessing game</title>
+  <meta name="description" content="Play Plain on Jetish (formerly playplain.app), the free 3-minute daily guessing game: 7 prompts, one target number each. Name the answer closest to the target." />
+  <link rel="preload" href="./assets/geist.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./assets/icon-192.png" sizes="180x180" />
+  <link rel="stylesheet" href="./styles.css?v=capy5" />
+  <script>
+    (function () {
+      var d = document.documentElement;
+      try {
+        var savedTheme = localStorage.getItem("dialed:theme:v2");
+        var t = savedTheme === "dark" ? "dark" : "light";
+        d.setAttribute("data-theme", t);
+        var m = document.querySelector('meta[name="theme-color"]');
+        if (m) m.setAttribute("content", t === "light" ? "#bfece2" : "#0e2f2b");
+      } catch (e) {}
+      try {
+        var savedEv = localStorage.getItem("dialed:event");
+        var q = /[?&]event=(christmas|halloween|none)(?:&|$)/.exec(location.search);
+        if (q) {
+          if (q[1] !== "none") d.setAttribute("data-event", q[1]);
+        } else if (savedEv && savedEv !== "auto") {
+          if (savedEv !== "none") d.setAttribute("data-event", savedEv);
+        } else {
+          var md = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date()).slice(5);
+          if (md === "10-31") d.setAttribute("data-event", "halloween");
+          else if (md >= "12-10" && md <= "12-26") d.setAttribute("data-event", "christmas");
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div id="backdrop" class="flight-backdrop" aria-hidden="true"></div>
+  <div id="header-host"></div>
+  <main id="main" class="app-main"></main>
+  <footer id="footer-host" class="app-footer"></footer>
+  <div id="overlay-host"></div>
+  <div id="confetti-host" class="confetti-layer" aria-hidden="true"></div>
+  <div id="toast-host" class="toast-host" aria-live="polite"></div>
+  <script type="module" src="./js/app.js?v=capy5"></script>
+</body>
+</html>
